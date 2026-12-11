@@ -5,11 +5,10 @@ Cloud infrastructure, platform engineering and automation by day; independent pr
 
 ## Organizations
 
-### [kadenz-live](https://github.com/kadenz-live) — self-hosted event ticketing
+### [kadenz-live](https://github.com/kadenz-live)
 
-[Kadenz](https://kadenz.live) is a ticketing platform for live events: a Rails API, a React web app and a Flutter scanner, self-hosted first. The public repos are the parts that stand on their own:
+[Kadenz](https://kadenz.live) — a self-hosted platform connecting bands, venues and live-music service providers (in development).
 
-- **[kadenz-scanner](https://github.com/kadenz-live/kadenz-scanner)** · Flutter (iOS, Android) — offline ticket validation by digest matching; the HMAC signing secret never reaches the device.
 - **[kadenz-ci](https://github.com/kadenz-live/kadenz-ci)** · Shell — hardened, Cosign-signed self-hosted GitHub Actions runner image with daily security rebuilds and an SBOM.
 
 ### [PixelCurator](https://github.com/PixelCurator) — on-device photo curation
